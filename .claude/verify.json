@@ -1,0 +1,7 @@
+{
+ "commands": [
+  "python3 -m unittest tests.test_naming tests.test_docs_language tests.test_apple_catalog tests.test_diagnosis_vectors",
+  "python3 scripts/locales_to_xcstrings.py --check"
+ ],
+ "timeout_minutes": 15
+}
