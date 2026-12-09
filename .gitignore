@@ -16,6 +16,8 @@ build/
 # Local tool settings (machine paths)
 .claude/*
 !.claude/settings.json
+!.claude/verify.json
+!.claude/queue.json
 CLAUDE.local.md
 
 # Editors / OS
